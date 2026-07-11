@@ -1,0 +1,15 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://github.com/jlcharly-code/openclassroomsproject.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[remote "origine"]
+	url = https://github.com/jlcharly-code/openclassroomsproject.git
+	fetch = +refs/heads/*:refs/remotes/origine/*
+[branch "main"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/main
